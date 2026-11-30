@@ -45,6 +45,14 @@ By employing a multi-channel EEG mental state classification architecture, this 
 ### Evaluation Setup
 The model is trained using Cross-Entropy Loss and the Adam optimizer (lr = 0.001) over 20 epochs with a batch size of 32.
 
+### Visualizations
+
+#### Multi-Channel EEG Signals Across Mental States
+![EEG Signals](eeg_Waves.png)
+
+#### Confusion Matrix Evaluasi LSTM
+![Confusion Matrix](CM_LSTMRNN.png)
+
 ### Metrics & Expected Output
 Due to distinct spectral signatures across classes and strict preprocessing isolation:
 * **Train / Test Isolation:** Prevents artificially inflated evaluation scores caused by data leakage.
